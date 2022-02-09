@@ -13,4 +13,4 @@ List of Key Features:
 * User gains experience and levels up as they use the timer more
 * User gains items to match their progression
 * Database that stores all of this data (account info, items gained, etc.)
-* Having the front-end as both a web app and an android app
+* Having the front-end for the web app
