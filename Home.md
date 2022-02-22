@@ -4,7 +4,7 @@ _The Pomodoro technique is a productivity technique used to break up focused wor
 ### 1.1 Purpose:
 Pomo Kingdom is a timer that combines the Pomodoro technique with RPG elements to make focused learning more fun and interactive. The purpose of this wiki is to function as an information document of requirements in the development of Pomo Kingdom. The requirements later described in the wiki help create priorities and act as milestones during the development of the software.
 ### 1.2 Scope:
-The Pomo Kingdom will be an android app and web application to help users manage their tasks and encourage the user to work with the time they have rather than against it. In addition, the user will be able to access real-time reports showing how much time they have spent working on each task/subject, the amounts of tasks completed, and the total hours of task working for each day and month. Users will also be able to add one another to their friend's lists to track each other's progress. The web and Android applications will be aesthetic and easy-to-use to inspire users to focus and complete their tasks.
+The Pomo Kingdom will be a web application to help users manage their tasks and encourage the user to work with the time they have rather than against it. In addition, the user will be able to access real-time reports showing how much time they have spent working on each task/subject, the amounts of tasks completed, and the total hours of task working for each day and month. Users will also be able to add one another to their friends' lists to track each other's progress. The web application will be aesthetic and easy-to-use to inspire users to focus and complete their tasks.
 
 List of Key Features:
 
@@ -18,15 +18,15 @@ List of Key Features:
 ##  2. Description
 
 ### 2.1 Project Architecture
-This project follows the client-server architecture model. The four main components of this project are the web application client, the android application client, the server, and the database. Both the web and android apps will connect to the same server, connecting both to the same database as well. The web and android apps will have the same functionality in general. Shown below is an image depicting the top-level architecture of the project including all four main components.
+This project follows the client-server architecture model. The four main components of this project are the web application client, the server, and the database. Shown below is an image depicting the top-level architecture of the project including all three main components.
 
 ![](https://i.imgur.com/6Sq23EL.png)
 
-### 2.2 Web and Android Clients
-The clients will be the website that we create and the android app. Both of these applications will connect to the database. Once the user is logged in, the client will retrieve their data from the database and then let the user use different features of the app such as the Pomodoro timer, user avatar, user level, user stats, item shop, and the friend system. The client can update the user’s information based on events in the client and can then send this updated information to the database. There are no functional differences between the web and android app, only UX changes to match the platform.
+### 2.2 Web Client
+The clients will be the website that we create and will be able to connect to the database. Once the user is logged in, the client will retrieve their data from the database and then let the user use different features of the app such as the Pomodoro timer, user avatar, user level, user stats, item shop, and the friend system. The client can update the user’s information based on events in the client and can then send this updated information to the database.
 
 ### 2.3 Server
-A single server will be used to run both the we band android clients. This server will provide an API which allows both front-ends to access the database for the creation, retrieval, updating, and deletion of data. The API will do most of the heavy lifting required to format the data properly, such as password encryption/decryption, organizing the data into the proper fields, and formatting the entire user object on the creation of a user. With this server API, the client will be able to make simple requests to access the database which can make fairly intricate changes or retrieval of the stored data.
+A single server will be used. This server will provide an API which allows the front-end to access the database for the creation, retrieval, updating, and deletion of data. The API will do most of the heavy lifting required to format the data properly, such as password encryption/decryption, organizing the data into the proper fields, and formatting the entire user object on the creation of a user. With this server API, the client will be able to make simple requests to access the database which can make fairly intricate changes or retrieval of the stored data.
 
 ### 2.4 Database
 We will be creating this database using MongoDB to store the user’s information. This includes the user’s username and encrypted password, the user's friends list, items received, the user’s current experience level, and other statistics as we see fit. It will also store all the different possible items that the user can unlock. When the user logs in, the database will be used to verify the credentials are the same as the ones stored in the database.
@@ -103,7 +103,6 @@ We will be creating this database using MongoDB to store the user’s informatio
 ##  4. Diagrams
 ### 4.1 Wireframes
 * [Webpage App Wireframe](https://drive.google.com/file/d/1rvIt8zKNzT4W9_HGvDaw1eE9pJ_wI3cz/view?usp=sharing)
-* [Android App Wireframe](https://drive.google.com/file/d/1eICQNOj4aBzlyMPwgkG_axBaraJ_DwLo/view?usp=sharing)
 ### 4.2 Use-Case Diagrams
 * [Character Management](https://drive.google.com/file/d/1O5o-_1f_gyFS2VliUHw-ov9UhXQAKAiJ/view?usp=sharing)
 * [Friends System](https://drive.google.com/file/d/11piN0gVF9w7ngw9i-jp3a_sTCRMXjOcr/view?usp=sharing)
@@ -117,9 +116,6 @@ We will be creating this database using MongoDB to store the user’s informatio
 * [Friends List](https://drive.google.com/file/d/1_DTYH8D9zTT2qnk_9fchkupj0TmzPshM/view?usp=sharing)
 
 ## Technology
-### Android App:
-Kotlin<br/>
-Android Studio
 ### Web App:
 React<br/>
 Express<br/>
