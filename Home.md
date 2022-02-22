@@ -20,7 +20,7 @@ List of Key Features:
 ### 2.1 Project Architecture
 This project follows the client-server architecture model. The four main components of this project are the web application client, the server, and the database. Shown below is an image depicting the top-level architecture of the project including all three main components.
 
-![](https://i.imgur.com/6Sq23EL.png)
+![](https://i.imgur.com/HJKQzvA.jpg)
 
 ### 2.2 Web Client
 The clients will be the website that we create and will be able to connect to the database. Once the user is logged in, the client will retrieve their data from the database and then let the user use different features of the app such as the Pomodoro timer, user avatar, user level, user stats, item shop, and the friend system. The client can update the user’s information based on events in the client and can then send this updated information to the database.
