@@ -13,7 +13,6 @@ List of Key Features:
 * User gains experience and levels up as they use the timer more
 * User gains items to match their progression
 * Database that stores all of this data (account info, items gained, etc.)
-* Having the front-end as both a web app and an android app
 
 ##  2. Description
 
@@ -35,7 +34,7 @@ We will be creating this database using MongoDB to store the user’s informatio
 ### 3.1 UI: 
 * User Registration/Login Page
    * UIReq1
-   * Description: Once the user has accessed the web page or android app they will be prompted with a registration or log in screen, they need to be logged in or registered to view their character/use the timer.
+   * Description: Once the user has accessed the web page they will be prompted with a registration or log in screen, they need to be logged in or registered to view their character/use the timer.
    * Dependency: N/A
 * Main Page with Timer and Character
    * UIReq2
@@ -97,9 +96,7 @@ We will be creating this database using MongoDB to store the user’s informatio
 * Security
   * NF2
   * Description: Every password that is saved into the database is automatically encrypted by the server. 
-* Adaptability (Android App)
-  * NF3
-  * Description: When the android app is run, it should be able to accommodate any Android screen size.
+
 ##  4. Diagrams
 ### 4.1 Wireframes
 * [Webpage App Wireframe](https://drive.google.com/file/d/1rvIt8zKNzT4W9_HGvDaw1eE9pJ_wI3cz/view?usp=sharing)
