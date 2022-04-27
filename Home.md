@@ -38,11 +38,11 @@ We will be creating this database using MongoDB to store the user’s informatio
    * Dependency: N/A
 * Main Page with Timer and Character
    * UIReq2
-   * Description: Once the user has logged in they can now be presented with the main page where they can start the Pomodoro timer to begin questing. They will also see their avatar with their character's stats along with the tasks they have made which they can select from. On the app, the timer and character have their own separate pages due to the limited space available on phone screens.
+   * Description: Once the user has logged in they can now be presented with the main page where they can start the Pomodoro timer to begin questing either solo or with friends. They will also see their avatar with their character's stats along with the tasks they have made which they can select from. On the app, the timer and character have their own separate pages due to the limited space available on phone screens.
    * Dependency: UIReq1
 * Friends Page
    * UIReq3
-   * Description: Once the user is logged in and on the main page, they will be able to navigate to their list of friends, of which they can add or remove, as well as view their friends' profiles.
+   * Description: Once the user is logged in and on the main page, they will be able to navigate to their list of friends, of which they can add or remove, view the friend's profile, and chat with their friends
    * Dependency: UIReq1, UIReq2
 * Item Shop Page
    * UIReq4
