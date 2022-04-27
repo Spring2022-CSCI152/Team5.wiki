@@ -120,7 +120,9 @@ NodeJS<br/>
 Javascript<br/>
 CSS<br/>
 HTML<br/>
+Postman Testing API<br/>
 ### Backend:
 MongoDB<br/>
+Mocha and Chai Testing Framework<br/>
 Insomnia
 
