@@ -115,14 +115,14 @@ We will be creating this database using MongoDB to store the user’s informatio
 ## Technology
 ### Web App:
 React<br/>
-Express<br/>
-NodeJS<br/>
 Javascript<br/>
 CSS<br/>
 HTML<br/>
 Postman Testing API<br/>
 ### Backend:
 MongoDB<br/>
+Express<br/>
+NodeJS<br/>
 Mocha and Chai Testing Framework<br/>
 Insomnia
 
