@@ -120,6 +120,7 @@ React<br/>
 Javascript<br/>
 CSS<br/>
 HTML<br/>
+Typescript<br/>
 Postman Testing API<br/>
 ### Backend:
 MongoDB<br/>
