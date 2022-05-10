@@ -101,7 +101,7 @@ We will be creating this database using MongoDB to store the user’s informatio
 
 ##  4. Diagrams
 ### 4.1 Wireframes
-* [Webpage App Wireframe](https://drive.google.com/file/d/1rvIt8zKNzT4W9_HGvDaw1eE9pJ_wI3cz/view?usp=sharing)
+* [Webpage App Wireframe](https://drive.google.com/file/d/1bGBlx80kgxUbHYvp416Qu9kPtoX9PXOp/view?usp=sharing)
 ### 4.2 Use-Case Diagrams
 * [Character Management](https://drive.google.com/file/d/1O5o-_1f_gyFS2VliUHw-ov9UhXQAKAiJ/view?usp=sharing)
 * [Friends System](https://drive.google.com/file/d/11piN0gVF9w7ngw9i-jp3a_sTCRMXjOcr/view?usp=sharing)
