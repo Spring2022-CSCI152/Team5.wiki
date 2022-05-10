@@ -19,7 +19,7 @@ List of Key Features:
 ##  2. Description
 
 ### 2.1 Project Architecture
-This project follows the client-server architecture model. The four main components of this project are the web application client, the server, and the database. Shown below is an image depicting the top-level architecture of the project including all three main components.
+This project follows the client-server architecture model. The three main components of this project are the web application client, the server, and the database. Shown below is an image depicting the top-level architecture of the project including all three main components.
 
 ![](https://i.imgur.com/HJKQzvA.jpg)
 
