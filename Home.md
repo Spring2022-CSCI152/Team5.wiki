@@ -111,7 +111,7 @@ We will be creating this database using MongoDB to store the user’s informatio
 * [Class Diagram](https://drive.google.com/file/d/1gYw-LoD0sC40uqZNzTRGlZyHzF78JBnm/view?usp=sharing)
 ### 4.4 Sequence Diagrams
 * [User Login](https://drive.google.com/file/d/1s2fw_ZmT0wpH4JfQavEKgcFDQHQxFVdY/view?usp=sharing)
-* [Item Shop](https://drive.google.com/file/d/17SoYUje_cAQCXvlEb0jUcoMQt3SRtJVo/view?usp=sharing)
+* [Item Shop](https://drive.google.com/file/d/1JHNOCiSGsq-uK9t5IETaHjW7EG715UCc/view?usp=sharing)
 * [Friends List](https://drive.google.com/file/d/1_DTYH8D9zTT2qnk_9fchkupj0TmzPshM/view?usp=sharing)
 
 ## Technology
