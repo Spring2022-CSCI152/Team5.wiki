@@ -11,7 +11,9 @@ List of Key Features:
 * Pomodoro Timer with the ability to change the time for intervals and the current task
 * Account login that saves user progress
 * User gains experience and levels up as they use the timer more
-* User gains items to match their progression
+* User gains items to match their progression and to boost their stats
+* User can real-time chat with friends
+* User can team up with friends to study and quest together
 * Database that stores all of this data (account info, items gained, etc.)
 
 ##  2. Description
@@ -38,15 +40,15 @@ We will be creating this database using MongoDB to store the user’s informatio
    * Dependency: N/A
 * Main Page with Timer and Character
    * UIReq2
-   * Description: Once the user has logged in they can now be presented with the main page where they can start the Pomodoro timer to begin questing either solo or with friends. They will also see their avatar with their character's stats along with the tasks they have made which they can select from. On the app, the timer and character have their own separate pages due to the limited space available on phone screens.
+   * Description: Once the user has logged in they can now be presented with the main page where they can start the Pomodoro timer to begin questing either solo or with friends. They will also see their avatar with their character's items along with the tasks they have made which they can select from. On the app, the timer and character have their own separate pages due to the limited space available on phone screens.
    * Dependency: UIReq1
 * Friends Page
    * UIReq3
-   * Description: Once the user is logged in and on the main page, they will be able to navigate to their list of friends, of which they can add or remove, view the friend's profile, and chat with their friends
+   * Description: Once the user is logged in and on the main page, they will be able to navigate to their list of friends, of which they can add or remove, view the friend's profile, chat with their friends, and quest with friends
    * Dependency: UIReq1, UIReq2
 * Item Shop Page
    * UIReq4
-   * Description: Once the user is logged in and on the main page, they will be able to navigate to an item shop, which will allow the player to spend the gold they have earned on items, which for the time being are only cosmetic. On the webpage, the character avatar and equipped items will also be shown, but for the app, only the item shop will be shown, as the app has a dedicated character page as described in the "Main Page with Timer and Character" UI requirement.
+   * Description: Once the user is logged in and on the main page, they will be able to navigate to an item shop, which will allow the player to spend the gold they have earned on items. On the webpage, the character avatar and equipped items will also be shown.
    * Dependency: UIReq1, UIReq2
 ### 3.2 Functional:
 * Database
@@ -56,11 +58,11 @@ We will be creating this database using MongoDB to store the user’s informatio
 * User Registration
   * FR2
   * Description: The user will be able to create a new profile by providing a username and password. Following our non-functional requirements of security and authentication, the password will be encrypted in the backend before being stored in the database.
-  * Dependency: FR1
+  * Dependency: FR1, NF1, NF2
 * User Login
   * FR3
   * Description: The user can access an already created account by providing the username and password created during the registration process. Usernames and passwords will be checked against the database in order to access individual accounts. Following our non-functional requirements of security and authentication, secure authentication will be used to check the input password against the encrypted password stored in the database.
-  * Dependency: FR1
+  * Dependency: FR1, NF1, NF2
 * Edit timer
   * FR4
   * Description: Allows the user to set the interval, small break, and large break times used in the software.
@@ -72,7 +74,7 @@ We will be creating this database using MongoDB to store the user’s informatio
 * User level and stats
   * FR6
   * Description: The user’s level will determine many of their stats, their stats improve as their level grows. For the time being, the stats available are just the character HP and gold, with the plan to maybe implement more complex game mechanics involving stats like strength and defense in the future. Progressing by completing tasks on the Pomo timer will allow the user to gain XP (experience points) and then level up, allowing them to progress in the game. All of the information related to the user’s current level, their XP, and their other stats will be stored using the database and will be account specific.
-  * Dependency: FR5
+  * Dependency: FR5, FR7
 * Items
   * FR7
   * Description: Items can be earned by players in a variety of ways, such as completing a task or purchasing in the item shop. These items can be broken down into categories, such as weapons, shields, or armor. They will be account-bound and stored in the database where the account information is held. The database will also be used to track what items the player currently has equipped at a given time. For the time being, items are only cosmetic, with the plan being to give them stat bonuses in the future if this project continues.
@@ -83,7 +85,7 @@ We will be creating this database using MongoDB to store the user’s informatio
   * Dependency: FR7
 * Friend System
   * FR9
-  * Description: Registered users will have the ability to add one another to their friend’s lists. This will allow for players to see each other’s progress, participate in activities together to give a bonus to their progress, and maybe even trade items.
+  * Description: Registered users will have the ability to add one another to their friend’s lists. This will allow for players to see each other’s progress, quest together to give a bonus to their progress, and real-time chat with friends.
   * Dependency: FR2, FR5
 * User Logout
   * FR10
